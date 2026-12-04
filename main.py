@@ -1,3 +1,22 @@
+"""Undervisited Radar: rank under-25k-visit games most likely to break out.
+
+Approach:
+- Week-kind detection: the median log-slope ("drift") of established
+  (>=25k visits) games classifies the snapshot as a dead week (output
+  nothing), a quiet week (short list), a normal week, or a viral week
+  (long list), and sets the shortlist length accordingly.
+- Dual-scorer ensemble: candidates are scored by (a) a table scorer —
+  interpolated log-rate tables over growth slope, recent level,
+  favorites ratio, session length and age, plus a 30-day projection
+  term — and (b) a projection scorer that extrapolates recent daily
+  visits over a staying-power duration derived from favorites ratio
+  and session length. Scores are converted to rank percentiles and
+  summed.
+- Spike/fade penalties: one-day spikes (max/median ratio, spike share
+  of the recent tail) and fading tails (last day vs recent max) are
+  penalized so decaying viral blips rank below sustained growers.
+"""
+
 import json, math, os, sys
 
 L = math.log
