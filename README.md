@@ -48,7 +48,7 @@ per case including interpreter start (cap: 2 s).
 - One-day spikes are treated as negative evidence, not positive: a
   max/median ratio above 6 with the spike still in the recent tail
   subtracts from the table score, and the projection scorer adds fade
-  and spike penalties, so decaying viral blips rank below slower but
+  and spike penalties, so decaying viral spikes rank below slower but
   sustained growers.
 - The single failing practice case (p02, score 0.3904 vs bar 0.4) is a
   quiet week with two breakouts; the drift signal places it in the

@@ -14,7 +14,7 @@ Approach:
   summed.
 - Spike/fade penalties: one-day spikes (max/median ratio, spike share
   of the recent tail) and fading tails (last day vs recent max) are
-  penalized so decaying viral blips rank below sustained growers.
+  penalized so decaying viral spikes rank below sustained growers.
 """
 
 import json, math, os, sys
