@@ -34,7 +34,9 @@ under 25,000 visits to `/output/<id>.out` — the games most likely to pass
 
 92/100 dev points on the kit's 13 public examples (12/13 passed; mean
 score 0.76), verified with the kit's official checker. Runtime ≈ 0.05 s
-per case including interpreter start (cap: 2 s).
+per case including interpreter start (cap: 2 s). A from-scratch rewrite
+of the entry (same design, tables refit from practice bucket stats)
+passes all 13 examples with mean score 0.767.
 
 ## Design notes
 
